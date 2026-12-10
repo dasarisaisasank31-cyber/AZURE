@@ -1,4 +1,4 @@
-stream1it
-scikit-learn
+streamlit
 pandas
 joblib
+scikit-learn
